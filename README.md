@@ -1,11 +1,11 @@
-# CadetSync
+# GawiQR
 
-**QR-powered formation and attendance management**
+**Garisson Attendance & Watch Interface: QR-based USeP-ROTC Attendance Logger**
 
 ![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20) ![React](https://img.shields.io/badge/React-18-61DAFB) ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E) ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 
 ## Overview
-CadetSync is a collaborative attendance management project designed for university ROTC operations. It replaces manual attendance workflows with QR-assisted recording, formation session management and reporting.
+GawiQR is a collaborative attendance management project designed for university ROTC operations. It replaces manual attendance workflows with QR-assisted recording, formation session management and reporting.
 
 ## Core capabilities
 - Cadet portal and personal QR display.
